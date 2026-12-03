@@ -122,7 +122,7 @@ services:
 
   redis:
     <<: *hardening
-    image: docker.io/library/redis:8.10-alpine@sha256:21090af93f8324db2f0f0f4f38a7c60369d47d917e000c3423d89d2ae2883537
+    image: docker.io/library/redis:8.12-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
     user: "10001:10001"
     # Mot de passe lu depuis le secret ; persistance désactivée (sessions et
     # compteurs éphémères) ; commandes dangereuses retirées.
